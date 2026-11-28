@@ -3,7 +3,6 @@
 > **Complete Technical Guide (Markdown & 4-Page Illustrated PDF)**:
 > - [docs/MODEL_ARCHITECTURE_AND_PIPELINE_GUIDE.md](docs/MODEL_ARCHITECTURE_AND_PIPELINE_GUIDE.md)
 > - [docs/MODEL_ARCHITECTURE_AND_PIPELINE_GUIDE.pdf](docs/MODEL_ARCHITECTURE_AND_PIPELINE_GUIDE.pdf)
-> - [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) (Living Architectural Memory & Change Log)
 
 ---
 
@@ -80,7 +79,6 @@ python scripts/09_interactive_mujoco_gui.py
 Humanoid/
 ├── LAUNCH_ALL_IN_ONE_PIPELINE.bat       # 1-click launcher for All-in-One Pipeline & 10-Epoch Live Trainer GUI
 ├── LAUNCH_INTERACTIVE_SIMULATOR.bat     # 1-click launcher for Interactive 3D Franka Panda Simulator GUI
-├── PROJECT_CONTEXT.md                   # Living project memory, architecture map & full change log
 ├── README.md                            # Project overview & quick-start guide
 ├── configs/
 │   └── pipeline_config.yaml             # Master YAML configuration for Stages 1–5

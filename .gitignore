@@ -27,3 +27,6 @@ ENV/
 *.log
 .DS_Store
 Thumbs.db
+
+# Local living project context (kept on PC only)
+PROJECT_CONTEXT.md
